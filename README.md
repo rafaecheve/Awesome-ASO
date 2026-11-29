@@ -48,6 +48,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [App Icon and Screenshot Sizes](https://topped.ai/tools/app-icon-and-screenshot-size) - Icon, screenshot and preview sizes for both stores, with sources.
 1. [App Store Localizer](https://asolocalization.com) - Localize App Store screenshots and metadata from a public listing URL; translate captions and publish to App Store Connect.
 1. [App Store Reviews Scraper](https://apify.com/wintersworks/appstore-reviews-scraper) - iOS reviews by country as CSV/JSON: rating, text, version, topic tags.
+1. [App Store Scraper](https://apify.com/librevlad/app-store-scraper) - Keyword rank positions, app details, reviews by country. iOS. JSON/CSV, no login.
 1. [app-console-mcp](https://github.com/Alekla0126/app-console-mcp) - Open-source MCP and CLI for Play Console, App Store Connect, AdMob. iOS, Android.
 1. [Appannie](https://www.appannie.com/tours/audience-intelligence)
 1. [Apparent App Report](https://apparent.fyi/tools/app-report) - Rating, reviews and countries for any App Store or Play app. Free, no sign-up.
