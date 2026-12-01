@@ -48,6 +48,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [App Store & Google Play Reviews Scraper](https://apify.com/ahmed.fouaad82/app-store-reviews) - iOS & Android reviews by country: rating, text, app version.
 1. [App Icon and Screenshot Sizes](https://topped.ai/tools/app-icon-and-screenshot-size) - Icon, screenshot and preview sizes for both stores, with sources.
 1. [App Store Localizer](https://asolocalization.com) - Localize App Store screenshots and metadata from a public listing URL; translate captions and publish to App Store Connect.
+1. [App Store Price](https://appstoreprice.org/en/calculator) - App Store prices by country; pricing calculator for 30+ regions. Free.
 1. [App Store Reviews Monitor](https://apify.com/contented_catwalk/app-store-reviews-monitor) - iOS reviews per country, only-new mode, per-version ratings. Apify.
 1. [App Store Reviews RSS](https://apify.com/pennydata/appstore-reviews-rss) - iOS reviews by app ID and country, JSON/CSV. $0.10 per 1,000 reviews.
 1. [App Store Reviews Scraper](https://mamoo85.github.io/open-data-actors/app-store-reviews.html) - iOS reviews and ratings, 150+ countries, JSON/CSV. Apify actor, free credit.
