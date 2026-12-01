@@ -76,6 +76,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [AppScreenshots](https://appscreenshots.net/) - Browser editor for App Store and Google Play screenshots. Free PNG export.
 5. [AppStills](https://appstills.com) - App Store & Google Play screenshot generator. 3D editor, 50 languages, free tier.
 4. [Appstore Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) - Open-source App Store screenshot generator.
+5. [ASO Length Checker](https://fdarkaou.github.io/aso-length-checker/) - App name, subtitle, keyword field limits, duplicate words. iOS. Free, MIT.
 5. [Appto](https://appto.store) - Mac app: App Store niche research, screenshots, metadata in 39 languages. From $14.99/mo.
 5. [AsoBeast](https://asobeast.com) - Open-source ASO rank tracker, competitors, reviews, MCP. iOS, Android. Self-host or $10/mo.
 5. [ASOClimb](https://asoclimb.com) - Keyword research, daily ranks, competitor gaps. iOS, Android. Free tier, $10/mo. API, MCP.
