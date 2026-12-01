@@ -98,6 +98,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 7. [ezscreenshots.com](https://www.ezscreenshots.com) - simple screenshot maker with localization, ASO and more
 8. [Firecrawl Alexandria Aptoide](https://alexandria.firecrawl.dev/aptoide-com?utm_source=awesome-aso&utm_medium=integration) - Android app search, permissions, ratings and version history.
 8. [FreshActors App Store & Play Scrapers](https://apify.com/freshactors) - iOS & Android app data, reviews & ASO keywords.
+1. [iOS App Icon Checker](https://launchindieapps.com/tools/ios-app-icon-checker) - Checks an icon against Apple's size, transparency and corner rules. Free.
 9. [looot reviews](https://github.com/loootai/looot-reviews) - Review themes, rating trend, rival weak spots. iOS, Android. MIT, self-host, paid API.
 8. [GetAppNiche](https://getappniche.com/tools/app-store-keyword-tool) - Free tool: who ranks for any keyword. iOS, Android. Paid: revenue estimates, API, MCP.
 9. [MagicScreenshots](https://www.magicscreenshots.com) - AI restyle and localize existing App Store screenshots. 40+ langs, RTL.
