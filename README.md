@@ -39,6 +39,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 24. [ASO – 11 WAYS TO INCREASE YOU APP DOWNLOADS](http://growthhackingpro.com/aso-11-ways-increase-app-downloads/)
 25. [The Complete App Store Optimization Checklist: 2016 Edition](https://sensortower.com/blog/app-store-optimization-checklist)
 26. [Apple Search Popularity Score Explained](https://trysonar.app/blog/apple-search-popularity) - What Apple's Search Popularity score (5-100) actually measures, the formula to estimate daily impressions from it, and how to use it for keyword research.
+27. [AI app discovery study (78 categories)](https://metarun.dev/research/ai-app-discovery) - How often an AI assistant's pick matches the App Store #1.
 
 ## Tools
 
@@ -48,6 +49,9 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [App Icon and Screenshot Sizes](https://topped.ai/tools/app-icon-and-screenshot-size) - Icon, screenshot and preview sizes for both stores, with sources.
 1. [App Store Localizer](https://asolocalization.com) - Localize App Store screenshots and metadata from a public listing URL; translate captions and publish to App Store Connect.
 1. [App Store Price](https://appstoreprice.org/en/calculator) - App Store prices by country; pricing calculator for 30+ regions. Free.
+1. [App Store Reviews Monitor](https://apify.com/contented_catwalk/app-store-reviews-monitor) - iOS reviews per country, only-new mode, per-version ratings. Apify.
+1. [App Store Reviews RSS](https://apify.com/pennydata/appstore-reviews-rss) - iOS reviews by app ID and country, JSON/CSV. $0.10 per 1,000 reviews.
+1. [App Store Reviews Scraper](https://mamoo85.github.io/open-data-actors/app-store-reviews.html) - iOS reviews and ratings, 150+ countries, JSON/CSV. Apify actor, free credit.
 1. [App Store Review Intelligence MCP](https://apify.com/parallelstudio/app-store-review-intelligence-mcp) - Review complaints by version, competitor compare. iOS, Android.
 1. [App Store Reviews Scraper](https://apify.com/wintersworks/appstore-reviews-scraper) - iOS reviews by country as CSV/JSON: rating, text, version, topic tags.
 1. [app-console-mcp](https://github.com/Alekla0126/app-console-mcp) - Open-source MCP and CLI for Play Console, App Store Connect, AdMob. iOS, Android.
@@ -64,6 +68,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 8. [Shotlingo](https://shotlingo.com) - Browser-based App Store screenshot generator with AI translation for 40+ languages and batch export.
 1. [Apparent App Report](https://apparent.fyi/tools/app-report) - Rating, reviews and countries for any App Store or Play app. Free, no sign-up.
 2. [appdesigns](https://appdesigns.click) - Free App Store & Google Play screenshot generator: real iPhone, iPad, Mac and Apple Watch frames, exact store sizes, no watermark, no account required.
+2. [APPLORE](https://applore.app/app-store-screenshot-generator) - Free App Store & Google Play screenshot generator, every size in one ZIP, no watermark.
 1. [Apple Ads API v5 Check](https://loopmarket.ing/guides/apple-ads-api-v5-check?utm_source=awesome-aso) - Paste code, find Apple Search Ads API v5 calls. Free, browser-only.
 1. [Apple App Store Scraper](https://apify.com/pennydata/apple-app-store-scraper) - iOS app search, ID lookup and top charts by country, JSON/CSV.
 2. [Applyra](https://www.applyra.io) - Keyword tracking, difficulty scores, competitors. iOS, Android. Free tier, $9.99/mo. API.
@@ -73,6 +78,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [AppScreenshots](https://appscreenshots.net/) - Browser editor for App Store and Google Play screenshots. Free PNG export.
 5. [AppStills](https://appstills.com) - App Store & Google Play screenshot generator. 3D editor, 50 languages, free tier.
 4. [Appstore Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) - Open-source App Store screenshot generator.
+5. [ASO Length Checker](https://fdarkaou.github.io/aso-length-checker/) - App name, subtitle, keyword field limits, duplicate words. iOS. Free, MIT.
 5. [Appto](https://appto.store) - Mac app: App Store niche research, screenshots, metadata in 39 languages. From $14.99/mo.
 5. [AsoBeast](https://asobeast.com) - Open-source ASO rank tracker, competitors, reviews, MCP. iOS, Android. Self-host or $10/mo.
 5. [ASOClimb](https://asoclimb.com) - Keyword research, daily ranks, competitor gaps. iOS, Android. Free tier, $10/mo. API, MCP.
@@ -89,6 +95,8 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 7. [ezscreenshots.com](https://www.ezscreenshots.com) - simple screenshot maker with localization, ASO and more
 8. [Firecrawl Alexandria Aptoide](https://alexandria.firecrawl.dev/aptoide-com?utm_source=awesome-aso&utm_medium=integration) - Android app search, permissions, ratings and version history.
 8. [FreshActors App Store & Play Scrapers](https://apify.com/freshactors) - iOS & Android app data, reviews & ASO keywords.
+9. [looot reviews](https://github.com/loootai/looot-reviews) - Review themes, rating trend, rival weak spots. iOS, Android. MIT, self-host, paid API.
+8. [GetAppNiche](https://getappniche.com/tools/app-store-keyword-tool) - Free tool: who ranks for any keyword. iOS, Android. Paid: revenue estimates, API, MCP.
 9. [MagicScreenshots](https://www.magicscreenshots.com) - AI restyle and localize existing App Store screenshots. 40+ langs, RTL.
 1. [Keyword Race](https://keywordrace.com) - App Store keyword research for indie iOS devs. Free checks.
 9. [Headloop](https://headloop.app) - Checks App Store header (21:9) and search (3:2) videos in the browser, no upload. Free.
@@ -96,6 +104,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 9. [GameQuant](https://gamequant.io) - Daily App Store top chart history in 170+ countries, download and revenue estimates.
 9. [Marteso](https://marteso.com) - ASO keyword tracking, AI metadata optimization and competitor analysis built for indie iOS developers. Permanent free tier (1 app, 50 keywords), Pro at €18/month.
 9. [MetaRun](https://metarun.dev) - App Store Connect tool: PPP pricing in 175 storefronts, listing localization, ASO. iOS.
+10. [PeekPanda](https://peekpanda.com) - iOS competitor intelligence: Meta ads, App Store search ranks, viral content. API, MCP.
 10. [OneStore](https://www.onestore.so) - Listings, screenshots, releases, reviews for App Store and Google Play. MCP. Free tier.
 10. [pitchboom.io](https://pitchboom.io) - Motion-design promo videos from your store page. 9:16, 16:9. 500 free credits, €30/mo.
 10. [SensorTower](https://sensortower.com)
@@ -113,6 +122,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 14. [Sonar](https://trysonar.app) - AI-first ASO platform for indie developers: keyword research with difficulty and popularity scores, daily rank tracking, review monitoring, and competitor gap analysis for iOS & Android. REST API, CLI, and [MCP server](https://github.com/trysonar/mcp) included.
 15. [Storeglow](https://storeglow.app) - App Store & Play screenshot generator. 39 languages, fastlane ZIP. Free tier, €49/yr.
 15. [Storelift](https://storelift.net) - Daily keyword rank tracking, rivals ranking above you. iOS, Android. Free tier, $20/mo.
+16. [TranslateMyImage](https://translatemyimage.com/screenshot-translator) - Translates text in app screenshots into 45 languages, keeps the layout. Free tier.
 1. [StoreStudio](https://storestudio.app/tools/) - Browser tools for App Store screenshot previews, size checks, and exports. Free starter.
 16. [Volution App Store Tools](https://apify.com/volutiontech) - Keyword rank tracker (18 countries, difficulty, suggestions), review insights (complaints, bugs, feature requests), top charts with rank changes, competitor update monitor. iOS. Pay per result, no login.
 
