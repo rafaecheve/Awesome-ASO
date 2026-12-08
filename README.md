@@ -112,6 +112,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 10. [PeekPanda](https://peekpanda.com) - iOS competitor intelligence: Meta ads, App Store search ranks, viral content. API, MCP.
 10. [OneStore](https://www.onestore.so) - Listings, screenshots, releases, reviews for App Store and Google Play. MCP. Free tier.
 10. [pitchboom.io](https://pitchboom.io) - Motion-design promo videos from your store page. 9:16, 16:9. 500 free credits, €30/mo.
+10. [Revenue Bear](https://apps.apple.com/us/app/revenue-bear/id6788975042) - App Store Connect, Stripe, Paddle and Gumroad sales in one feed with widgets. iPhone.
 10. [SensorTower](https://sensortower.com)
 11. [ShipShots](https://percymcn.github.io/shipshots/) - Free, no-signup, 100% in-browser App Store screenshot generator; configure once and export exact-dimension PNGs for every required size as a zip.
 12. [Shots](https://shots.run) - Hosted MCP server for AI coding agents to generate App Store screenshots, app icons, ASO listing copy, and localization. Works with Codex, Claude Code, Cursor, and other MCP clients.
