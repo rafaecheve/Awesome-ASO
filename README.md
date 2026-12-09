@@ -78,6 +78,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 4. [AppPage.net](https://apppage.net/tools) - Free ASO audit, keyword rank checker, competitor comparison. iOS, Android. MCP.
 4. [AppRankly](https://github.com/zmsp/AppRankly) - Open-source, self-hosted ASO keyword audit tool and mobile app store analytics dashboard for iOS and Android.
 1. [AppScreenshots](https://appscreenshots.net/) - Browser editor for App Store and Google Play screenshots. Free PNG export.
+1. [Appsium ASO Score](https://appsium.io/tools/aso-score) - Free App Store listing audit, 0-100: metadata, screenshots, ratings. iOS.
 5. [AppStills](https://appstills.com) - App Store & Google Play screenshot generator. 3D editor, 50 languages, free tier.
 4. [Appstore Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) - Open-source App Store screenshot generator.
 5. [ASO Length Checker](https://fdarkaou.github.io/aso-length-checker/) - App name, subtitle, keyword field limits, duplicate words. iOS. Free, MIT.
