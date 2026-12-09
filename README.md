@@ -40,6 +40,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 25. [The Complete App Store Optimization Checklist: 2016 Edition](https://sensortower.com/blog/app-store-optimization-checklist)
 26. [Apple Search Popularity Score Explained](https://trysonar.app/blog/apple-search-popularity) - What Apple's Search Popularity score (5-100) actually measures, the formula to estimate daily impressions from it, and how to use it for keyword research.
 27. [AI app discovery study (78 categories)](https://metarun.dev/research/ai-app-discovery) - How often an AI assistant's pick matches the App Store #1.
+28. [App Store listing gap study](https://appsium.io/reports/app-store-listing-gap-2026) - 6,853 US apps: In-App Events, languages, screenshots by rating count.
 
 ## Tools
 
