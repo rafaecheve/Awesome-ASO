@@ -56,6 +56,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [App Store Reviews Scraper](https://mamoo85.github.io/open-data-actors/app-store-reviews.html) - iOS reviews and ratings, 150+ countries, JSON/CSV. Apify actor, free credit.
 1. [App Store Review Intelligence MCP](https://apify.com/parallelstudio/app-store-review-intelligence-mcp) - Review complaints by version, competitor compare. iOS, Android.
 1. [App Store Reviews Scraper](https://apify.com/wintersworks/appstore-reviews-scraper) - iOS reviews by country as CSV/JSON: rating, text, version, topic tags.
+1. [App Store Scraper](https://apify.com/librevlad/app-store-scraper) - Keyword rank positions, app details, reviews by country. iOS. JSON/CSV, no login.
 1. [app-console-mcp](https://github.com/Alekla0126/app-console-mcp) - Open-source MCP and CLI for Play Console, App Store Connect, AdMob. iOS, Android.
 1. [Appannie](https://www.appannie.com/tours/audience-intelligence)
 2. [Appstore Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) - Open-source App Store screenshot generator.
