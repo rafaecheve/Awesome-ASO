@@ -82,6 +82,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 4. [Appstore Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) - Open-source App Store screenshot generator.
 5. [ASO Length Checker](https://fdarkaou.github.io/aso-length-checker/) - App name, subtitle, keyword field limits, duplicate words. iOS. Free, MIT.
 5. [Appto](https://appto.store) - Mac app: App Store niche research, screenshots, metadata in 39 languages. From $14.99/mo.
+5. [AppTrack Ninja ASO Audit](https://apptrack.ninja/aso/audit) - Free 0-100 ASO score, top 5 fixes. iOS, Android. No sign-up.
 5. [AsoBeast](https://asobeast.com) - Open-source ASO rank tracker, competitors, reviews, MCP. iOS, Android. Self-host or $10/mo.
 5. [ASOClimb](https://asoclimb.com) - Keyword research, daily ranks, competitor gaps. iOS, Android. Free tier, $10/mo. API, MCP.
 1. [ASOMaster](https://asomaster.app) - Mac and Windows app: keyword ranks in 107 markets, real Apple Ads popularity, AI listings and localization, publishing, MCP. iOS, Android. €15.99/mo.
