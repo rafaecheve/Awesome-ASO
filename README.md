@@ -59,6 +59,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [app-console-mcp](https://github.com/Alekla0126/app-console-mcp) - Open-source MCP and CLI for Play Console, App Store Connect, AdMob. iOS, Android.
 1. [Appannie](https://www.appannie.com/tours/audience-intelligence)
 2. [Appstore Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) - Open-source App Store screenshot generator.
+1. [ASO Keyword Rank Tracker](https://apify.com/printer-data/app-store-keyword-rank-tracker?utm_source=awesome-aso&utm_medium=community&utm_campaign=growth-2026-12) - Keyword ranks on App Store & Google Play by country. $2/1k checks.
 3. [BoostYourApp](https://boostyour.app) - ASO Decision Engine that tells you what to change in your next update to rank higher
 4. [Deeplink](http://www.deeplink.me)
 5. [FreshActors App Store & Play Scrapers](https://apify.com/freshactors) - iOS & Android app data, reviews & ASO keywords.
