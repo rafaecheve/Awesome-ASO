@@ -111,6 +111,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 9. [MetaRun](https://metarun.dev) - App Store Connect tool: PPP pricing in 175 storefronts, listing localization, ASO. iOS.
 10. [PeekPanda](https://peekpanda.com) - iOS competitor intelligence: Meta ads, App Store search ranks, viral content. API, MCP.
 10. [OneStore](https://www.onestore.so) - Listings, screenshots, releases, reviews for App Store and Google Play. MCP. Free tier.
+10. [Pandapi App Review Alerts](https://rabiislimane.github.io/pandapi-tools/app-review-alerts/?utm_source=awesome-aso) - Daily email of new iOS & Google Play reviews, any app. Pay per review.
 10. [pitchboom.io](https://pitchboom.io) - Motion-design promo videos from your store page. 9:16, 16:9. 500 free credits, €30/mo.
 11. [Play Store Listing Checker](https://freehtmltoapk.com/tools/play-store-listing-checker) - Play title/description limits, policy words. Free, no sign-up.
 10. [SensorTower](https://sensortower.com)
