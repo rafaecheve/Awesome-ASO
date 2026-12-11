@@ -109,6 +109,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 9. [GameQuant](https://gamequant.io) - Daily App Store top chart history in 170+ countries, download and revenue estimates.
 9. [Marteso](https://marteso.com) - ASO keyword tracking, AI metadata optimization and competitor analysis built for indie iOS developers. Permanent free tier (1 app, 50 keywords), Pro at €18/month.
 9. [MetaRun](https://metarun.dev) - App Store Connect tool: PPP pricing in 175 storefronts, listing localization, ASO. iOS.
+1. [Native Animation Store Shots](https://nativeanimation.com/store-shots) - Free App Store & Google Play screenshot templates, browser editor.
 10. [PeekPanda](https://peekpanda.com) - iOS competitor intelligence: Meta ads, App Store search ranks, viral content. API, MCP.
 10. [OneStore](https://www.onestore.so) - Listings, screenshots, releases, reviews for App Store and Google Play. MCP. Free tier.
 10. [pitchboom.io](https://pitchboom.io) - Motion-design promo videos from your store page. 9:16, 16:9. 500 free credits, €30/mo.
