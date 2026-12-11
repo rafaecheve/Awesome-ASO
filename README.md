@@ -135,6 +135,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 ## Datasets
 
 1. [Fastemy ASO Cases](https://aso.fastemy.com/dataset/) - Sourced ASO case studies with before/after metrics. CSV, JSON, CC BY 4.0.
+2. [Storelift Pulse](https://storelift.net/pulse/) - Monthly App Store chart turnover and top climbers by storefront. CSV, CC BY 4.0.
 
 ## Books
 
