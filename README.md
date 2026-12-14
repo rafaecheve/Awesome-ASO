@@ -130,7 +130,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 15. [Storelift](https://storelift.net) - Daily keyword rank tracking, rivals ranking above you. iOS, Android. Free tier, $20/mo.
 16. [TranslateMyImage](https://translatemyimage.com/screenshot-translator) - Translates text in app screenshots into 45 languages, keeps the layout. Free tier.
 1. [StoreStudio](https://storestudio.app/tools/) - Browser tools for App Store screenshot previews, size checks, and exports. Free starter.
-16. [Volution App Store Tools](https://apify.com/volutiontech) - Keyword rank tracker (18 countries, difficulty, suggestions), review insights (complaints, bugs, feature requests), top charts with rank changes, competitor update monitor. iOS. Pay per result, no login.
+16. [Volution App Store Tools](https://apify.com/volutiontech) - Keyword rank tracker (21 countries, difficulty, suggestions), review insights (complaints, bugs, feature requests), top charts with rank changes, competitor update monitor. iOS. Pay per result, no login.
 
 ## Datasets
 
