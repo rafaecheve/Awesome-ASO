@@ -44,6 +44,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 ## Tools
 
 1. [AdMapix](https://www.admapix.com) - Ad intelligence and app market data for competitor research.
+1. [Apogee](https://useapogee.app/free-aso-score/) - ASO score out of 100 for any App Store or Play app, top 3 fixes. Free, no sign-up.
 1. [App Availability](https://appavailability.com) - Per-country availability, rating and chart rank. iOS, Android. Free tier.
 1. [App Listing Agent](https://applistingagent.com) - MCP for App Store Connect & Google Play: listings, screenshots, icons. Paid.
 1. [App Store & Google Play Reviews Scraper](https://apify.com/ahmed.fouaad82/app-store-reviews) - iOS & Android reviews by country: rating, text, app version.
