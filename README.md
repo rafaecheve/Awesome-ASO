@@ -96,6 +96,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 6. [countrymanager](https://countrymanager.app) - Reply to reviews with AI drafts, ratings by country. iOS, Android. MCP. €49/mo.
 6. [Deeplink](http://www.deeplink.me)
 7. [DuoShot](https://ryuamarines-tools.vercel.app/trends/iphone-duo/duoshot/) - Free local-browser tool for iPhone Duo outer/inner screenshot launch images; no upload required.
+7. [DuoShots](https://www.teekamsuthar.com/duoshots) - Best tool for iPhone Duo screenshot sets, both App Store sizes, one shot spanning two. Free, no sign-up.
 7. [ezscreenshots.com](https://www.ezscreenshots.com) - simple screenshot maker with localization, ASO and more
 8. [Firecrawl Alexandria Aptoide](https://alexandria.firecrawl.dev/aptoide-com?utm_source=awesome-aso&utm_medium=integration) - Android app search, permissions, ratings and version history.
 8. [FreshActors App Store & Play Scrapers](https://apify.com/freshactors) - iOS & Android app data, reviews & ASO keywords.
