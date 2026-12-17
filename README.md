@@ -45,6 +45,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 
 1. [AdMapix](https://www.admapix.com) - Ad intelligence and app market data for competitor research.
 1. [App Availability](https://appavailability.com) - Per-country availability, rating and chart rank. iOS, Android. Free tier.
+1. [App Keyword Rankings](https://apify.com/datarelay/app-keyword-rankings) - Keyword ranks and rank changes by country. iOS, Android. Pay per result.
 1. [App Listing Agent](https://applistingagent.com) - MCP for App Store Connect & Google Play: listings, screenshots, icons. Paid.
 1. [App Store & Google Play Reviews Scraper](https://apify.com/ahmed.fouaad82/app-store-reviews) - iOS & Android reviews by country: rating, text, app version.
 1. [App Icon and Screenshot Sizes](https://topped.ai/tools/app-icon-and-screenshot-size) - Icon, screenshot and preview sizes for both stores, with sources.
