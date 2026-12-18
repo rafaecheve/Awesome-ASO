@@ -17,7 +17,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 2. [App Store Optimization – A Crucial Piece of the Mobile App Marketing Puzzle](https://blog.kissmetrics.com/app-store-optimization/)
 3. [The right way to ask users to review your app](https://medium.com/circa/the-right-way-to-ask-users-to-review-your-app-9a32fd604fca)
 4. [App release planning: don’t build a wall, build a cottage](http://blog.invisionapp.com/app-release-planning/)
-5. [How I got 2.3 million app downloads (without spending a cent on marscreenshots,appApple feed)keting)](https://medium.com/@stuartkhall/how-i-got-2-3m-app-downloads-without-spending-a-cent-on-marketing-f4823b6bc779)
+5. [How I got 2.3 million app downloads (without spending a cent on marketing)](https://medium.com/@stuartkhall/how-i-got-2-3m-app-downloads-without-spending-a-cent-on-marketing-f4823b6bc779)
 6. [How My App Ended Up In An Apple Ad, And What Happened Next](http://www.fastcompany.com/3043401/how-my-app-ended-up-in-an-apple-ad-and-what-happened-next)
 7. [7 onboarding mistakes to avoid](https://medium.com/@bayramannakov/7-onboarding-mistakes-to-avoid-96418169def6)
 8. [Mobile Growth with Morgan Brown — Lecture notes](https://medium.com/mobile-growth/mobile-growth-with-morgan-brown-lecture-notes-4f922b75ac57)
@@ -45,8 +45,8 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 
 1. [AdMapix](https://www.admapix.com) - Ad intelligence and app market data for competitor research.
 1. [App Availability](https://appavailability.com) - Per-country availability, rating and chart rank. iOS, Android. Free tier.
-1. [App Listing Agent](https://applistingagent.com) - MCP for App Store Connect & Google Play: listings, screenshots,fee icons. Pa
-1. [App Reviews by Country](https://apify.com/printer-data/app-store-reviews-scraper?utm_source=awesome-aso&utm_medium=community&utm_campaign=growth-2026-12) - iOS reviews; often ~10 per apfeep (Apple d). $0.10/1k.
+1. [App Listing Agent](https://applistingagent.com) - MCP for App Store Connect & Google Play: listings, screenshots, icons. Paid.
+1. [App Reviews by Country](https://apify.com/printer-data/app-store-reviews-scraper?utm_source=awesome-aso&utm_medium=community&utm_campaign=growth-2026-12) - iOS reviews; often ~10 per app (Apple feed). $0.10/1k.
 1. [App Store & Google Play Reviews Scraper](https://apify.com/ahmed.fouaad82/app-store-reviews) - iOS & Android reviews by country: rating, text, app version.
 1. [App Icon and Screenshot Sizes](https://topped.ai/tools/app-icon-and-screenshot-size) - Icon, screenshot and preview sizes for both stores, with sources.
 1. [App Store Localizer](https://asolocalization.com) - Localize App Store screenshots and metadata from a public listing URL; translate captions and publish to App Store Connect.
