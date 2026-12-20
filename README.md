@@ -72,6 +72,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 2. [appdesigns](https://appdesigns.click) - Free App Store & Google Play screenshot generator: real iPhone, iPad, Mac and Apple Watch frames, exact store sizes, no watermark, no account required.
 2. [APPLORE](https://applore.app/app-store-screenshot-generator) - Free App Store & Google Play screenshot generator, every size in one ZIP, no watermark.
 1. [Apple Ads API v5 Check](https://loopmarket.ing/guides/apple-ads-api-v5-check?utm_source=awesome-aso) - Paste code, find Apple Search Ads API v5 calls. Free, browser-only.
+1. [Apple App Store Scraper & ASO Rank Tracker](https://apify.com/pegton/app-store-scraper) - iOS keyword ranks, top charts, 175 countries. Official API.
 1. [Apple App Store Scraper](https://apify.com/pennydata/apple-app-store-scraper) - iOS app search, ID lookup and top charts by country, JSON/CSV.
 2. [Applyra](https://www.applyra.io) - Keyword tracking, difficulty scores, competitors. iOS, Android. Free tier, $9.99/mo. API.
 3. [AppNiche](https://getappniche.com/tools/app-store-keyword-tool) - Free ASO keyword opportunity checker for indie iOS apps.
