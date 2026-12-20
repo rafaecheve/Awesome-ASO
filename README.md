@@ -135,6 +135,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 ## Datasets
 
 1. [Fastemy ASO Cases](https://aso.fastemy.com/dataset/) - Sourced ASO case studies with before/after metrics. CSV, JSON, CC BY 4.0.
+1. [Complaint Radar](https://mytab0r.github.io/complaint-radar/) - 2,155 one- and two-star App Store reviews from 23 apps in 3 niches (AI video/UGC editors, AI calorie/macro trackers, social schedulers), clustered into 28 pain themes. Free HTML+PDF samples, full ranked report $29 per niche.
 
 ## Books
 
