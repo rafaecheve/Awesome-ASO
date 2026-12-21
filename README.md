@@ -57,6 +57,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [App Store Review Intelligence MCP](https://apify.com/parallelstudio/app-store-review-intelligence-mcp) - Review complaints by version, competitor compare. iOS, Android.
 1. [App Store Reviews Scraper](https://apify.com/wintersworks/appstore-reviews-scraper) - iOS reviews by country as CSV/JSON: rating, text, version, topic tags.
 1. [app-console-mcp](https://github.com/Alekla0126/app-console-mcp) - Open-source MCP and CLI for Play Console, App Store Connect, AdMob. iOS, Android.
+1. [app-review-alerts](https://github.com/wiks-sq/app-review-alerts) - Python script posting new low-star App Store reviews to Slack. Free, open source.
 1. [Appannie](https://www.appannie.com/tours/audience-intelligence)
 2. [Appstore Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) - Open-source App Store screenshot generator.
 3. [BoostYourApp](https://boostyour.app) - ASO Decision Engine that tells you what to change in your next update to rank higher
