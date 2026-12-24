@@ -71,6 +71,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [Apparent App Report](https://apparent.fyi/tools/app-report) - Rating, reviews and countries for any App Store or Play app. Free, no sign-up.
 2. [appdesigns](https://appdesigns.click) - Free App Store & Google Play screenshot generator: real iPhone, iPad, Mac and Apple Watch frames, exact store sizes, no watermark, no account required.
 2. [APPLORE](https://applore.app/app-store-screenshot-generator) - Free App Store & Google Play screenshot generator, every size in one ZIP, no watermark.
+1. [Appcanto](https://appcanto.com/en) - App Store, Google Play, AdMob and AdSense revenue, chart ranks, keyword tracking and hosted MCP server. iOS, Web. Free tier.
 1. [Apple Ads API v5 Check](https://loopmarket.ing/guides/apple-ads-api-v5-check?utm_source=awesome-aso) - Paste code, find Apple Search Ads API v5 calls. Free, browser-only.
 1. [Apple App Store Scraper](https://apify.com/pennydata/apple-app-store-scraper) - iOS app search, ID lookup and top charts by country, JSON/CSV.
 2. [Applyra](https://www.applyra.io) - Keyword tracking, difficulty scores, competitors. iOS, Android. Free tier, $9.99/mo. API.
