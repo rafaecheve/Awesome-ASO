@@ -85,6 +85,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 5. [AsoBeast](https://asobeast.com) - Open-source ASO rank tracker, competitors, reviews, MCP. iOS, Android. Self-host or $10/mo.
 5. [ASOClimb](https://asoclimb.com) - Keyword research, daily ranks, competitor gaps. iOS, Android. Free tier, $10/mo. API, MCP.
 1. [ASOMaster](https://asomaster.app) - Mac and Windows app: keyword ranks in 107 markets, real Apple Ads popularity, AI listings and localization, publishing, MCP. iOS, Android. €15.99/mo.
+1. [ASOon](https://www.asoon.app) - Keyword ranks, competitors, reviews, ASC analytics, graded weekly moves. iOS. Free tier.
 6. [ASOScan ASO Skills](https://github.com/ASOScan/aso-skills) - Open-source AI-agent skills for App Store Optimization: keyword research, keyword opportunities, competitor & review analysis, and a metadata/ASO-score audit. Works in Claude Code, Cursor, and any Agent-Skills client.
 1. [Boltshorts Mobile Games Data](https://github.com/phescobbar/mobile-games-data) - Open CSV of App Store and Google Play facts for ~8,000 games: ratings, downloads, prices, ads and IAP labels, sizes, chart positions. Free, CC BY 4.0.
 7. [BoostYourApp](https://boostyour.app) - ASO Decision Engine that tells you what to change in your next update to rank higher
