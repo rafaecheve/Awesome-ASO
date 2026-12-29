@@ -14,6 +14,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 ## Articles & Posts
 
 1. [42 Mobile A/B Testing Terms You Need to Know](http://blog.optimizely.com/2015/03/05/43-mobile-ab-testing-terms-you-need-to-know/)
+1. [App Store keyword localization](https://asodock.com/reports/app-store-keyword-localization) - 54 paired searches across nine markets, with ranks in CSV.
 2. [App Store Optimization – A Crucial Piece of the Mobile App Marketing Puzzle](https://blog.kissmetrics.com/app-store-optimization/)
 3. [The right way to ask users to review your app](https://medium.com/circa/the-right-way-to-ask-users-to-review-your-app-9a32fd604fca)
 4. [App release planning: don’t build a wall, build a cottage](http://blog.invisionapp.com/app-release-planning/)
