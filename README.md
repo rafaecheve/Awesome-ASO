@@ -47,6 +47,7 @@ _To contribute, click README.md and then the pencil icon. Make your changes and 
 1. [App Availability](https://appavailability.com) - Per-country availability, rating and chart rank. iOS, Android. Free tier.
 1. [App Listing Agent](https://applistingagent.com) - MCP for App Store Connect & Google Play: listings, screenshots, icons. Paid.
 1. [App Store & Google Play Reviews Scraper](https://apify.com/ahmed.fouaad82/app-store-reviews) - iOS & Android reviews by country: rating, text, app version.
+1. [App Store & Google Play Reviews Scraper by mcpkit](https://apify.com/mcpkit/app-reviews-scraper) - iOS & Android reviews, full App Store history.
 1. [App Icon and Screenshot Sizes](https://topped.ai/tools/app-icon-and-screenshot-size) - Icon, screenshot and preview sizes for both stores, with sources.
 1. [App Store Localizer](https://asolocalization.com) - Localize App Store screenshots and metadata from a public listing URL; translate captions and publish to App Store Connect.
 1. [App Store Preview Video Checker](https://launchindieapps.com/tools/app-store-preview-video-checker) - Checks app previews against Apple's size, length and codec specs.
